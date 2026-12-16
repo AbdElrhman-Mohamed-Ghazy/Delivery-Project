@@ -1,18 +1,18 @@
-# تحسين مسارات التوصيل
+# Delivery Route Optimization
 
-مشروع تفاعلي يحاكي توصيل الطلبات داخل مدينة، ويبحث عن مسار مناسب لزيارة نقاط التوصيل بأقل وقت ممكن. تظهر المدينة والشاحنة والمسار في واجهة مرئية، ويمكن تعديل عدد الطلبات وحالة المرور قبل تشغيل المحاكاة.
+An interactive simulation of delivering orders across a city. It finds an efficient route to visit delivery stops, while visualizing the city, truck, and route. You can adjust the number of orders and traffic conditions before starting the simulation.
 
-## المميزات
+## Features
 
-- إنشاء مدينة وطلبات توصيل عشوائية.
-- تحسين ترتيب الزيارات باستخدام الخوارزمية الجينية و`2-opt`.
-- إيجاد أقصر زمن للتنقل بين النقاط باستخدام خوارزمية `Dijkstra`، مع مراعاة اتجاهات الشوارع والازدحام.
-- تشغيل المحاكاة والتحكم في سرعتها، مع خيار الرجوع إلى المستودع.
+- Generate a city and delivery stops.
+- Optimize stop order with a Genetic Algorithm and `2-opt`.
+- Find fastest travel times between stops with `Dijkstra`, accounting for one-way streets and traffic.
+- Run the delivery simulation, adjust its speed, and optionally return to the depot.
 
-## التشغيل
+## Run
 
-افتح المشروع عبر خادم محلي للملفات الثابتة، مثل إضافة Live Server في VS Code، ثم افتح صفحة `index.html`. يلزم الخادم المحلي لدعم وحدات JavaScript.
+Serve the project locally using a static web server, such as the Live Server VS Code extension, then open `index.html`. A local server is required for JavaScript modules.
 
-## التقنيات
+## Technologies
 
-HTML وCSS وJavaScript، مع الرسم على عنصر Canvas دون مكتبات خارجية.
+HTML, CSS, and JavaScript with Canvas rendering; no external libraries required.
